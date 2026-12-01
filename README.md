@@ -18,7 +18,13 @@ Markdown notes in your macOS menu bar — always one click away.
 
 ## Install
 
-Build from source (requires Xcode 15+ / macOS 14+):
+```sh
+brew install --cask lodev09/tap/neonotes
+```
+
+Or download the DMG from [Releases](https://github.com/lodev09/neonotes/releases/latest). Requires macOS 14+.
+
+Or build from source (requires Xcode 15+):
 
 ```sh
 git clone https://github.com/lodev09/neonotes.git
